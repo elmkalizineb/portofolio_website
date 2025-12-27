@@ -202,6 +202,19 @@ nav .right a span {
   display: flex;
   flex-direction: column;
 }
+.contact-section .group form .error{
+  color: red;
+  font-size: 15px;
+  padding: 0 10px;
+  margin:10px;
+}
+.contact-section .group form .success{
+  text-align: center;
+  color: var(--secondary-color);
+  font-size: 15px;
+  padding: 0 10px;
+  margin: 20px;
+}
 .contact-section .group form input,
 .contact-section .group form textarea {
   font-family: "Poppins", sans-serif;

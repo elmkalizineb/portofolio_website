@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin-style1.css" />
+</head>
+<body>
+
+<header class="dashboard-header">
+  <h1>Messages Dashboard</h1>
+  <p>Messages received from the portfolio contact form</p>
+
+  <div class="toolbar">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search messages..."
+    />
+
+    <select id="sortSelect">
+      <option value="newest">Newest first</option>
+      <option value="oldest">Oldest first</option>
+    </select>
+
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </div>
+</header>
+
+<main class="messages-container">
+  <div class="table-card">
+
+    <!-- Desktop Table -->
+    <table class="message-table">
+      <thead>
+        <tr>
+          <th>Status</th>
+          <th>Nom</th>
+          <th>Email</th>
+          <th>Message</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody class="message-body"></tbody>
+    </table>
+
+    <!-- Mobile Cards -->
+    <div class="mobile-messages" id="mobileMessages"></div>
+
+  </div>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

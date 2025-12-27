@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Theme Variables */
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --border: #e5e7eb;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #334155;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Header */
+.dashboard-header {
+  background: var(--card);
+  padding: 1.8rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  font-size: 1.8rem;
+}
+
+.dashboard-header p {
+  color: var(--muted);
+  margin: 0.4rem 0 1rem;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  /* border: 2px solid red; */
+}
+
+.toolbar input,
+.toolbar select,
+.toolbar button {
+  padding: 0.55rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+.toolbar button {
+  cursor: pointer;
+}
+
+/* Container */
+.messages-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Card */
+.table-card {
+  background: var(--card);
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+
+/* Table */
+.message-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.message-table th,
+.message-table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.message-table th {
+  background: rgba(0,0,0,0.03);
+  font-weight: 600;
+}
+
+/* Status */
+.status {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.unread {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.read {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Buttons */
+.action-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.read-btn {
+  background: var(--accent);
+  color: white;
+}
+
+/* Mobile Cards */
+.mobile-messages {
+  display: none;
+}
+
+.mobile-card {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-card h4 {
+  margin-bottom: 0.3rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .message-table {
+    display: none;
+  }
+
+  .mobile-messages {
+    display: block;
+  }
+}

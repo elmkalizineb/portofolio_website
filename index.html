@@ -55,10 +55,8 @@
         <div class="text">
           <h2>Hi , I'm Zineb 🌻</h2>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
-            voluptatibus voluptate esse nostrum quae reprehenderit odio! Soluta
-            aut earum recusandae sed. Temporibus maxime accusamus voluptas sunt.
-          </p>
+            Junior Web Developper <br>
+            I build modern, responsive websites using HTML, CSS, and JavaScript.
 
           <div class="links">
             <a href="#skills">
@@ -158,14 +156,18 @@
           <form action="">
             <label for="name">Name </label>
             <input type="text" name="name" id="name">
+            <div class="error" id="name-error"></div>
 
            <label for="email">Email</label>
            <input type="email" name="email" id="email">
+           <div class="error" id="email-error"></div>
 
            <label for="message">Message</label>
            <textarea id="message" cols="30" rows="10"></textarea>
+           <div class="error" id="message-error"></div>
 
-           <button type="submit">Send Message </button>
+           <button class="js-form-btn" type="submit">Send Message </button>
+           <div class="success" id="success-message"></div>
 
           
           </form>
