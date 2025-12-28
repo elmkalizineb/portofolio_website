@@ -53,7 +53,8 @@ form.addEventListener("submit", (event) => {
             name:nameInput.value,
             email:emailInput.value,
             message:messageInput.value,
-            date: new Date().toLocaleString()
+            date: new Date().toLocaleString(),
+            read:false
         }
 
         // Get existing array messages otherwise create a new one 

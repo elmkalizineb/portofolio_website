@@ -164,6 +164,19 @@ body {
   }
 
   .mobile-messages {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: center ;
+    
   }
+  .mobile-messages .mobile-card{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+   }
+   .mobile-card  p , .mobile-card h4 {
+    font-size: 20px;
+    align-self: center;
+   } 
 }
