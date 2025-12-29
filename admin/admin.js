@@ -17,7 +17,6 @@ const mobileContainer = document.getElementById("mobileMessages");
 const searchInput = document.getElementById("searchInput");
 const sortSelect = document.getElementById("sortSelect");
 const darkToggle = document.getElementById("darkModeToggle");
-const deleteBtn = document.querySelector(".delete-btn");
 
 
 /***************************************************
@@ -127,7 +126,7 @@ function applyFilters() {
     // date sort 
     filtered.sort((a, b) => {
         sortSelect.value ===
-            'Newset first' ? new Date(b.date) - new Date(a.date)
+            'newset' ? new Date(b.date) - new Date(a.date)
             : new Date(a.date) - new Date(b.date);
 
     });
