@@ -48,9 +48,6 @@ This project presents my profile as a **Web Developer** and includes an **admin 
   - localStorage
   - Dynamic Rendering
   - Filtering & Sorting Logic
-
----
-
-## 📁 Project Structure
+  - Dark Mode Toggle
 
 
